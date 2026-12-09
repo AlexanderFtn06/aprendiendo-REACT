@@ -1,24 +1,15 @@
 import './App.css'
+import { TwitterFollowCard } from './TwitterFollowCard'
 
 export function App() {
   return (
-    <article>
-      <header>
-        <img
-          alt="El avatar de Alexander Faustino"
-          src="https://unavatar.io/github/AlexanderFtn06"
-        />
-        <div>
-          <strong>Alexander Faustino</strong>
-          <span>@alexfto10</span>
-        </div>
-      </header>
+    <>
+      <TwitterFollowCard isFollowimg userName="AlexanderFtn06" name="Alexande Faustino" />
+      <TwitterFollowCard isFollowimg={false} userName="ArisGuimera" name="Aris Guimera" />
+      <TwitterFollowCard isFollowimg userName="ArisGuimera" name="Aris Guimera" />
+      <TwitterFollowCard isFollowimg userName="ArisGuimera" name="Aris Guimera" />
+      <TwitterFollowCard isFollowimg userName="ArisGuimera" name="Aris Guimera" />
 
-      <aside>
-        <button>
-          Seguir
-        </button>
-      </aside>
-    </article>
+    </>
   )
 }
